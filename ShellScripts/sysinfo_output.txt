@@ -1,0 +1,9 @@
+Name: Aaryan Mahto | Roll No: 2601010046 | Date: 2026-12-02 13:54:11
+CPU Model: 13th Gen Intel(R) Core(TM) i5-13420H
+CPU Cores:                                  12
+Memory Total: 7.6Gi | Used: 541Mi
+Top 3 Processes by CPU:
+    165 snapfuse         0.8
+      1 systemd          0.5
+    208 snapd            0.3
+Report generated successfully.
